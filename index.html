@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto Joven Emprendedor</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(to right,#1e1e2f,#2c2c54);
+color:white;
+}
+
+header{
+text-align:center;
+padding:30px;
+}
+
+section{
+background:white;
+color:black;
+margin:20px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+h2{
+color:#333;
+}
+
+button{
+background:#1e1e2f;
+color:white;
+padding:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+input{
+padding:8px;
+margin:5px;
+width:120px;
+}
+
+.ad{
+background:#ccc;
+padding:20px;
+text-align:center;
+border-radius:10px;
+margin:20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Proyecto Joven Emprendedor</h1>
+<p>Ideas reales para empezar desde chico</p>
+</header>
+
+<section>
+<h2>Si tenés menos de 16</h2>
+<p>✔ Pedí apoyo a tus padres.</p>
+<p>✔ Vendé algo simple y económico.</p>
+<p>✔ Reinvertí lo que ganes.</p>
+</section>
+
+<section>
+<h2>Si tenés 16 a 18</h2>
+<p>✔ Buscá trabajo part-time.</p>
+<p>✔ Ahorrá una parte diaria.</p>
+<p>✔ Comprá y revendé productos.</p>
+</section>
+
+<section>
+<h2>Simulador de Ganancias</h2>
+
+<p>Precio de compra:</p>
+<input type="number" id="compra">
+
+<p>Precio de venta:</p>
+<input type="number" id="venta">
+
+<p>Cantidad:</p>
+<input type="number" id="cantidad">
+
+<br><br>
+<button onclick="calcular()">Calcular</button>
+
+<h3 id="resultado"></h3>
+
+</section>
+
+<div class="ad">
+<h3>Espacio para publicidad futura</h3>
+<p>Aquí podrás poner anuncios cuando tengas edad o ayuda de un adulto.</p>
+</div>
+
+<footer>
+<p>© 2026 Proyecto Joven Emprendedor</p>
+</footer>
+
+<script>
+function calcular(){
+let compra=document.getElementById("compra").value;
+let venta=document.getElementById("venta").value;
+let cantidad=document.getElementById("cantidad").value;
+
+let ganancia=(venta-compra)*cantidad;
+
+document.getElementById("resultado").innerText="Ganancia estimada: $"+ganancia;
+}
+</script>
+
+</body>
+</html>
